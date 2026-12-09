@@ -52,10 +52,10 @@ function agregarNetflixAlPedido() {
 
     if (cantidadSeleccionada === "1") {
         nombreParaCarrito = "Netflix (1 Perfil)";
-        precioParaCarrito = 33;
+        precioParaCarrito = 34;
     } else if (cantidadSeleccionada === "2") {
         nombreParaCarrito = "Netflix (2 Perfiles)";
-        precioParaCarrito = 66; 
+        precioParaCarrito = 67; 
     } else if (cantidadSeleccionada === "3") {
         nombreParaCarrito = "Netflix (3 Perfiles)";
         precioParaCarrito = 99;
@@ -136,7 +136,7 @@ function agregarPrimevideoAlPedido() {
 
     if (cantidadSeleccionada === "1") {
         nombreParaCarrito = "primevideo (1 Perfil)";
-        precioParaCarrito = 12;
+        precioParaCarrito = 13;
     } else if (cantidadSeleccionada === "2") {
         nombreParaCarrito = "primevideo (2 Perfiles)";
         precioParaCarrito = 24; 
@@ -168,7 +168,7 @@ function agregarParamountAlPedido() {
 
     if (cantidadSeleccionada === "1") {
         nombreParaCarrito = "paramount (1 Perfil)";
-        precioParaCarrito = 24;
+        precioParaCarrito = 23;
     } else if (cantidadSeleccionada === "2") {
         nombreParaCarrito = "paramount (2 Perfiles)";
         precioParaCarrito = 38; 
